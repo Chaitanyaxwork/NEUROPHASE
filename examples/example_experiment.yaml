@@ -1,0 +1,16 @@
+source: synthetic
+subject: SYNTHETIC
+condition: synthetic
+seed: 2026
+k: 4
+k_range: [3, 4, 5, 6]
+n_init: 10
+mode: jump
+max_order: 4
+surrogates: 1000
+preprocessing:
+  low: 1.0
+  high: 40.0
+  reference: average
+  artifact_uv: 200.0
+  artifact_pad_s: 1.0

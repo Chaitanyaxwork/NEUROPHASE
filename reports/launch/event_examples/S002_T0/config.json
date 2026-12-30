@@ -1,0 +1,46 @@
+{
+  "source": "S002R04.edf",
+  "subject": "SYNTHETIC",
+  "condition": "synthetic",
+  "seed": 2026,
+  "k": 4,
+  "k_range": [
+    3,
+    4,
+    5
+  ],
+  "n_init": 5,
+  "max_iter": 200,
+  "peak_distance_ms": 10.0,
+  "max_peaks": 4000,
+  "mode": "jump",
+  "smooth_ms": 0.0,
+  "max_order": 4,
+  "alpha": 0.5,
+  "surrogates": 1000,
+  "train_fraction": 0.6,
+  "gap_s": 1.0,
+  "synthetic_seconds": 40.0,
+  "preprocessing": {
+    "low": 1.0,
+    "high": 40.0,
+    "notch": [],
+    "reference": "average",
+    "resample": null,
+    "channels": [],
+    "artifact_uv": 200.0,
+    "artifact_pad_s": 1.0,
+    "min_segment_s": 2.0,
+    "ica_exclude": [],
+    "ica_components": null
+  },
+  "preprocessing_scope": "split",
+  "events": [
+    "T0"
+  ],
+  "event_pre_s": 0.0,
+  "event_post_s": 0.0,
+  "baseline": [],
+  "surrogate_batch": 100,
+  "max_decoded_mb": 512
+}

@@ -1,0 +1,17 @@
+trial,event,onset_s,duration_s,start,stop,baseline_start,baseline_stop,partition,exclusion
+0,T0,0.0,4.1,0,656,0,0,train,artifact_or_short_clean_interval
+2,T0,8.2,4.1,1312,1968,1312,1312,train,
+4,T0,16.4,4.1,2624,3280,2624,2624,train,artifact_or_short_clean_interval
+6,T0,24.6,4.1,3936,4592,3936,3936,train,
+8,T0,32.8,4.1,5248,5904,5248,5248,train,artifact_or_short_clean_interval
+10,T0,41.0,4.1,6560,7216,6560,6560,train,artifact_or_short_clean_interval
+12,T0,49.2,4.1,7872,8528,7872,7872,train,artifact_or_short_clean_interval
+14,T0,57.4,4.1,9184,9840,9184,9184,train,artifact_or_short_clean_interval
+16,T0,65.6,4.1,10496,11152,10496,10496,train,artifact_or_short_clean_interval
+18,T0,73.8,0.0,11808,11808,11808,11808,train,empty_interval
+22,T0,73.8,4.1,11808,12464,11808,11808,test,split_or_gap_boundary
+24,T0,82.0,4.1,13120,13776,13120,13120,test,artifact_or_short_clean_interval
+26,T0,90.2,4.1,14432,15088,14432,14432,test,
+28,T0,98.4,4.1,15744,16400,15744,15744,test,artifact_or_short_clean_interval
+30,T0,106.6,4.1,17056,17712,17056,17056,test,
+32,T0,114.8,4.1,18368,19024,18368,18368,test,artifact_or_short_clean_interval

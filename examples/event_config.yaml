@@ -1,0 +1,15 @@
+source: S001R04.edf
+preprocessing_scope: split
+events: [T1]
+event_pre_s: 0.0
+event_post_s: 0.0
+baseline: []
+seed: 2026
+k: 4
+k_range: [3, 4, 5]
+n_init: 10
+surrogates: 1000
+surrogate_batch: 100
+mode: jump
+train_fraction: 0.6
+gap_s: 1.0

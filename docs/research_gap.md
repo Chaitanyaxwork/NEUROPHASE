@@ -1,0 +1,2 @@
+# Research gap
+The contribution is an inspectable Python laboratory joining existing methods, not a new syntax theory. The engineering gap addressed is traceable configurations, boundary-safe estimators, synthetic calibration, a continuous-feature comparator and independent release verification in one offline workflow. Unresolved science includes whether results generalize to held-out people, whether state definitions are stable, and whether temporal dependence survives alternative discretizations. Small pilot data cannot settle these issues.

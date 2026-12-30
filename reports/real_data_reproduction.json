@@ -1,0 +1,6 @@
+{
+  "dataset": "eegmmidb 1.0.0",
+  "recording": "S001R01.edf",
+  "numeric_results_equal": true,
+  "new_experiment_id": "fa4f7d7700e74f6ca5050ecfbc2c1812"
+}

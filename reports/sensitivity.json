@@ -1,0 +1,483 @@
+{
+  "scope": "Exploratory; repeated views of one recording, not independent participants",
+  "recording": "S001R01.edf",
+  "input_sha256": {
+    "S001R01.edf": "4743b736131a7e147c150e8b37711029b6cda5e356c4b3e8261a03cdcaaf8b0c"
+  },
+  "surrogates": 199,
+  "seed": 2026,
+  "operations": [
+    {
+      "operation": "channel_selection",
+      "retained": [
+        "FC5",
+        "FC3",
+        "FC1",
+        "FCz",
+        "FC2",
+        "FC4",
+        "FC6",
+        "C5",
+        "C3",
+        "C1",
+        "Cz",
+        "C2",
+        "C4",
+        "C6",
+        "CP5",
+        "CP3",
+        "CP1",
+        "CPz",
+        "CP2",
+        "CP4",
+        "CP6",
+        "Fp1",
+        "Fpz",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AFz",
+        "AF4",
+        "AF8",
+        "F7",
+        "F5",
+        "F3",
+        "F1",
+        "Fz",
+        "F2",
+        "F4",
+        "F6",
+        "F8",
+        "FT7",
+        "FT8",
+        "T7",
+        "T8",
+        "T9",
+        "T10",
+        "TP7",
+        "TP8",
+        "P7",
+        "P5",
+        "P3",
+        "P1",
+        "Pz",
+        "P2",
+        "P4",
+        "P6",
+        "P8",
+        "PO7",
+        "PO3",
+        "POz",
+        "PO4",
+        "PO8",
+        "O1",
+        "Oz",
+        "O2",
+        "Iz"
+      ],
+      "excluded": []
+    },
+    {
+      "operation": "reference",
+      "value": "average"
+    },
+    {
+      "operation": "zero_phase_iir",
+      "low": 1.0,
+      "high": 40.0,
+      "order": 4,
+      "notch": []
+    },
+    {
+      "operation": "artifact_mask",
+      "threshold_uv": 200.0,
+      "padding_s": 1.0,
+      "excluded_samples": 4610,
+      "clean_intervals": [
+        [
+          0,
+          1367
+        ],
+        [
+          2932,
+          3723
+        ],
+        [
+          4269,
+          5862
+        ],
+        [
+          8026,
+          8756
+        ],
+        [
+          9091,
+          9760
+        ]
+      ],
+      "reason": "amplitude, BAD annotation or short segment"
+    }
+  ],
+  "rows": [
+    {
+      "k": 3,
+      "minimum_duration_ms": 0,
+      "mode": "jump",
+      "changed_samples": 0,
+      "observed_cmi_bits": 0.0012524057190752558,
+      "effect_bits": -0.00022543833455316372,
+      "p_value": 0.44,
+      "bh_q": 0.6092307692307692
+    },
+    {
+      "k": 3,
+      "minimum_duration_ms": 0,
+      "mode": "clock",
+      "changed_samples": 0,
+      "observed_cmi_bits": 0.0029870884334517456,
+      "effect_bits": 0.0013632046395423778,
+      "p_value": 0.035,
+      "bh_q": 0.09692307692307693
+    },
+    {
+      "k": 3,
+      "minimum_duration_ms": 0,
+      "mode": "peak",
+      "changed_samples": 0,
+      "observed_cmi_bits": 0.013858750563968236,
+      "effect_bits": 0.003607635760214811,
+      "p_value": 0.175,
+      "bh_q": 0.35
+    },
+    {
+      "k": 3,
+      "minimum_duration_ms": 20,
+      "mode": "jump",
+      "changed_samples": 779,
+      "observed_cmi_bits": 0.0003331412521885291,
+      "effect_bits": -0.0032950465603257045,
+      "p_value": 0.965,
+      "bh_q": 1.0
+    },
+    {
+      "k": 3,
+      "minimum_duration_ms": 20,
+      "mode": "clock",
+      "changed_samples": 779,
+      "observed_cmi_bits": 0.026834404862144723,
+      "effect_bits": 0.025109090748112756,
+      "p_value": 0.005,
+      "bh_q": 0.02
+    },
+    {
+      "k": 3,
+      "minimum_duration_ms": 20,
+      "mode": "peak",
+      "changed_samples": 779,
+      "observed_cmi_bits": 0.010458985393061226,
+      "effect_bits": 0.0006069050331459734,
+      "p_value": 0.34,
+      "bh_q": 0.5100000000000001
+    },
+    {
+      "k": 3,
+      "minimum_duration_ms": 40,
+      "mode": "jump",
+      "changed_samples": 1764,
+      "observed_cmi_bits": 0.0006410205572473515,
+      "effect_bits": -0.00832919445605509,
+      "p_value": 0.965,
+      "bh_q": 1.0
+    },
+    {
+      "k": 3,
+      "minimum_duration_ms": 40,
+      "mode": "clock",
+      "changed_samples": 1764,
+      "observed_cmi_bits": 0.0036365848912920384,
+      "effect_bits": 0.0017592724116809026,
+      "p_value": 0.015,
+      "bh_q": 0.04909090909090909
+    },
+    {
+      "k": 3,
+      "minimum_duration_ms": 40,
+      "mode": "peak",
+      "changed_samples": 1764,
+      "observed_cmi_bits": 0.02745154086745938,
+      "effect_bits": 0.016468515930960395,
+      "p_value": 0.005,
+      "bh_q": 0.02
+    },
+    {
+      "k": 4,
+      "minimum_duration_ms": 0,
+      "mode": "jump",
+      "changed_samples": 0,
+      "observed_cmi_bits": 0.012683570756951923,
+      "effect_bits": 0.005942492010382451,
+      "p_value": 0.02,
+      "bh_q": 0.060000000000000005
+    },
+    {
+      "k": 4,
+      "minimum_duration_ms": 0,
+      "mode": "clock",
+      "changed_samples": 0,
+      "observed_cmi_bits": 0.010569855118839122,
+      "effect_bits": 0.005431035739323265,
+      "p_value": 0.005,
+      "bh_q": 0.02
+    },
+    {
+      "k": 4,
+      "minimum_duration_ms": 0,
+      "mode": "peak",
+      "changed_samples": 0,
+      "observed_cmi_bits": 0.023573443443082986,
+      "effect_bits": -0.008183245348438103,
+      "p_value": 0.87,
+      "bh_q": 1.0
+    },
+    {
+      "k": 4,
+      "minimum_duration_ms": 20,
+      "mode": "jump",
+      "changed_samples": 1077,
+      "observed_cmi_bits": 0.0224087088547682,
+      "effect_bits": 0.005800839106338586,
+      "p_value": 0.155,
+      "bh_q": 0.34875
+    },
+    {
+      "k": 4,
+      "minimum_duration_ms": 20,
+      "mode": "clock",
+      "changed_samples": 1077,
+      "observed_cmi_bits": 0.03449138062693091,
+      "effect_bits": 0.028907742298828584,
+      "p_value": 0.005,
+      "bh_q": 0.02
+    },
+    {
+      "k": 4,
+      "minimum_duration_ms": 20,
+      "mode": "peak",
+      "changed_samples": 1077,
+      "observed_cmi_bits": 0.03415568238689737,
+      "effect_bits": 0.00342187891155845,
+      "p_value": 0.27,
+      "bh_q": 0.42260869565217396
+    },
+    {
+      "k": 4,
+      "minimum_duration_ms": 40,
+      "mode": "jump",
+      "changed_samples": 2101,
+      "observed_cmi_bits": 0.05097980199248919,
+      "effect_bits": 0.010047134951944543,
+      "p_value": 0.21,
+      "bh_q": 0.3771428571428571
+    },
+    {
+      "k": 4,
+      "minimum_duration_ms": 40,
+      "mode": "clock",
+      "changed_samples": 2101,
+      "observed_cmi_bits": 0.005645071130046642,
+      "effect_bits": 0.0005714456941917504,
+      "p_value": 0.22,
+      "bh_q": 0.3771428571428571
+    },
+    {
+      "k": 4,
+      "minimum_duration_ms": 40,
+      "mode": "peak",
+      "changed_samples": 2101,
+      "observed_cmi_bits": 0.044335010641274764,
+      "effect_bits": 0.011679481810525062,
+      "p_value": 0.065,
+      "bh_q": 0.16714285714285715
+    },
+    {
+      "k": 5,
+      "minimum_duration_ms": 0,
+      "mode": "jump",
+      "changed_samples": 0,
+      "observed_cmi_bits": 0.030457089791101843,
+      "effect_bits": 0.012960453182693038,
+      "p_value": 0.005,
+      "bh_q": 0.02
+    },
+    {
+      "k": 5,
+      "minimum_duration_ms": 0,
+      "mode": "clock",
+      "changed_samples": 0,
+      "observed_cmi_bits": 0.020734419087377276,
+      "effect_bits": 0.009225766657445298,
+      "p_value": 0.005,
+      "bh_q": 0.02
+    },
+    {
+      "k": 5,
+      "minimum_duration_ms": 0,
+      "mode": "peak",
+      "changed_samples": 0,
+      "observed_cmi_bits": 0.07802749283458255,
+      "effect_bits": 0.007411072980048991,
+      "p_value": 0.27,
+      "bh_q": 0.42260869565217396
+    },
+    {
+      "k": 5,
+      "minimum_duration_ms": 20,
+      "mode": "jump",
+      "changed_samples": 1209,
+      "observed_cmi_bits": 0.04443201285220422,
+      "effect_bits": 0.0027251195161528963,
+      "p_value": 0.355,
+      "bh_q": 0.5112
+    },
+    {
+      "k": 5,
+      "minimum_duration_ms": 20,
+      "mode": "clock",
+      "changed_samples": 1209,
+      "observed_cmi_bits": 0.04300581421314398,
+      "effect_bits": 0.02998868332085918,
+      "p_value": 0.005,
+      "bh_q": 0.02
+    },
+    {
+      "k": 5,
+      "minimum_duration_ms": 20,
+      "mode": "peak",
+      "changed_samples": 1209,
+      "observed_cmi_bits": 0.05836744689609663,
+      "effect_bits": -0.013398563296074487,
+      "p_value": 0.91,
+      "bh_q": 1.0
+    },
+    {
+      "k": 5,
+      "minimum_duration_ms": 40,
+      "mode": "jump",
+      "changed_samples": 2371,
+      "observed_cmi_bits": 0.09065674347488173,
+      "effect_bits": -0.021437977355524704,
+      "p_value": 0.795,
+      "bh_q": 0.9868965517241379
+    },
+    {
+      "k": 5,
+      "minimum_duration_ms": 40,
+      "mode": "clock",
+      "changed_samples": 2371,
+      "observed_cmi_bits": 0.006481605510040289,
+      "effect_bits": -0.002260095904820958,
+      "p_value": 0.995,
+      "bh_q": 1.0
+    },
+    {
+      "k": 5,
+      "minimum_duration_ms": 40,
+      "mode": "peak",
+      "changed_samples": 2371,
+      "observed_cmi_bits": 0.0845240217295462,
+      "effect_bits": 0.007687008153128297,
+      "p_value": 0.21,
+      "bh_q": 0.3771428571428571
+    },
+    {
+      "k": 6,
+      "minimum_duration_ms": 0,
+      "mode": "jump",
+      "changed_samples": 0,
+      "observed_cmi_bits": 0.048900491960334413,
+      "effect_bits": 0.013938300972923742,
+      "p_value": 0.01,
+      "bh_q": 0.036
+    },
+    {
+      "k": 6,
+      "minimum_duration_ms": 0,
+      "mode": "clock",
+      "changed_samples": 0,
+      "observed_cmi_bits": 0.031064409184743624,
+      "effect_bits": 0.009114545566362386,
+      "p_value": 0.005,
+      "bh_q": 0.02
+    },
+    {
+      "k": 6,
+      "minimum_duration_ms": 0,
+      "mode": "peak",
+      "changed_samples": 0,
+      "observed_cmi_bits": 0.13371308930972425,
+      "effect_bits": -0.003320077671434579,
+      "p_value": 0.55,
+      "bh_q": 0.7071428571428572
+    },
+    {
+      "k": 6,
+      "minimum_duration_ms": 20,
+      "mode": "jump",
+      "changed_samples": 1350,
+      "observed_cmi_bits": 0.07080561941200436,
+      "effect_bits": -0.018365395381009023,
+      "p_value": 0.92,
+      "bh_q": 1.0
+    },
+    {
+      "k": 6,
+      "minimum_duration_ms": 20,
+      "mode": "clock",
+      "changed_samples": 1350,
+      "observed_cmi_bits": 0.04751015210884013,
+      "effect_bits": 0.024229129721791,
+      "p_value": 0.005,
+      "bh_q": 0.02
+    },
+    {
+      "k": 6,
+      "minimum_duration_ms": 20,
+      "mode": "peak",
+      "changed_samples": 1350,
+      "observed_cmi_bits": 0.13697372707336886,
+      "effect_bits": -0.0013735337611687493,
+      "p_value": 0.52,
+      "bh_q": 0.6933333333333334
+    },
+    {
+      "k": 6,
+      "minimum_duration_ms": 40,
+      "mode": "jump",
+      "changed_samples": 2563,
+      "observed_cmi_bits": 0.28299055464697265,
+      "effect_bits": 0.046806396260691246,
+      "p_value": 0.07,
+      "bh_q": 0.168
+    },
+    {
+      "k": 6,
+      "minimum_duration_ms": 40,
+      "mode": "clock",
+      "changed_samples": 2563,
+      "observed_cmi_bits": 0.007393470922838485,
+      "effect_bits": -0.005437782623286617,
+      "p_value": 1.0,
+      "bh_q": 1.0
+    },
+    {
+      "k": 6,
+      "minimum_duration_ms": 40,
+      "mode": "peak",
+      "changed_samples": 2563,
+      "observed_cmi_bits": 0.14955735448639995,
+      "effect_bits": 0.011859313727130422,
+      "p_value": 0.175,
+      "bh_q": 0.35
+    }
+  ]
+}

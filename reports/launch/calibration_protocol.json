@@ -1,0 +1,51 @@
+{
+  "seed": 713920,
+  "surrogates": 1000,
+  "batch_size": 1000,
+  "alpha": 0.05,
+  "regimes": [
+    {
+      "name": "binary_stationary",
+      "k": 2,
+      "n": 500,
+      "datasets": 1000,
+      "kind": "null"
+    },
+    {
+      "name": "four_state_stationary",
+      "k": 4,
+      "n": 500,
+      "datasets": 1000,
+      "kind": "null"
+    },
+    {
+      "name": "short_sparse",
+      "k": 6,
+      "n": 100,
+      "datasets": 100,
+      "kind": "sparse"
+    },
+    {
+      "name": "nonstationary_stress",
+      "k": 2,
+      "n": 500,
+      "datasets": 100,
+      "kind": "nonstationary"
+    },
+    {
+      "name": "order2_power",
+      "k": 2,
+      "n": 500,
+      "datasets": 100,
+      "kind": "order2"
+    },
+    {
+      "name": "order3_stress_cmi2",
+      "k": 2,
+      "n": 500,
+      "datasets": 100,
+      "kind": "order3"
+    }
+  ],
+  "claim": "Prespecified finite simulation grid; no universal calibration or paper replication"
+}

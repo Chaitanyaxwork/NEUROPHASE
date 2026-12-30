@@ -1,0 +1,13 @@
+# Event-aware research
+
+New 2.1 experiments default to isolated chronological preprocessing. Training and test portions are independently filtered and resampled; optional ICA is fitted on training only and applied to both. The split is recorded in samples. Old configurations lacking `preprocessing_scope` load as `legacy` to preserve numerical reproduction; use `preprocessing_scope: split` explicitly in new YAML files. Interactive preview remains a labelled whole-recording exploration, not this isolated evaluation.
+
+`events: []` selects whole recording; `events: [T1]` selects annotation durations with `event_pre_s` and `event_post_s` padding. Baseline `[start, stop]` is relative to onset and must end at or before zero; an empty list disables it. Baseline subtraction is channel-wise on each accepted trial. Inspect baseline placement: an interval before a cue is not necessarily physiological rest.
+
+Out-of-recording, train/test or gap-crossing, overlapping accepted and artifact-contaminated epochs are excluded with reasons. No clipped partial trials are silently substituted. Each accepted trial creates separate discrete histories and continuous windows, including when adjacent trials touch. First/last dwell lengths are censored. The complete pipeline requires enough train/test peaks and trial lengths for continuous prediction; it fails explicitly rather than fabricating missing estimates. For short events, use the event module for descriptive analysis and report the continuous limitation.
+
+Official PhysioNet v1.0.0: runs 1/2 are eyes open/closed. Runs 3/7/11 execute left/right fists, 4/8/12 imagine them. Runs 5/9/13 execute both fists/feet, 6/10/14 imagine them. T0 denotes rest; T1 left fist or both fists; T2 right fist or both feet depending on task. The adapter infers dataset identity from standard filenames, not a cryptographic certification: validate provenance before using this mapping on renamed local files. Unknown codes remain visible.
+
+Source: https://physionet.org/content/eegmmidb/1.0.0/ (accessed 2026-12-09). ODC Attribution 1.0; dataset DOI 10.13026/C28G6P. Cite BCI2000 DOI 10.1109/TBME.2004.827072 as requested by the source.
+
+Run an event configuration with `neurophase --root results run-experiment examples/event_config.yaml`. Set its source to a locally acquired EDF. In the UI use Event and Trial Laboratory, then Experiment Manager. `results.json` contains per-trial state statistics and exclusions; `trials.csv` contains the selection audit. Aggregate trial/recording outcomes within participant and condition before using Participant and Condition Comparison. Never treat trials as people. Compare CMI across separately fitted models cautiously; state-specific comparisons require aligned templates.

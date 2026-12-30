@@ -1,0 +1,49 @@
+{
+  "status": "exploratory; one participant; no population inference",
+  "participants": [
+    "S001"
+  ],
+  "surrogates_per_recording": 1000,
+  "results": [
+    {
+      "run": 1,
+      "id": "c1edd207730e44cca3ac9f7ce204de05",
+      "condition": "eyes_open",
+      "cmi_bits": 0.012683570756951923,
+      "p_value": 0.015984015984015984,
+      "heldout_gev": 0.5412876529639781,
+      "excluded_samples": 4610,
+      "holm_p": 0.03196803196803197
+    },
+    {
+      "run": 2,
+      "id": "628786393a1145258c0f381ef4fa3e57",
+      "condition": "eyes_closed",
+      "cmi_bits": 0.09388000366266969,
+      "p_value": 0.000999000999000999,
+      "heldout_gev": 0.6726531582753773,
+      "excluded_samples": 8560,
+      "holm_p": 0.003996003996003996
+    },
+    {
+      "run": 3,
+      "id": "bdd98e95bdad4b4da8567021c9545328",
+      "condition": "motor_execution",
+      "cmi_bits": 0.019999724440713962,
+      "p_value": 0.3166833166833167,
+      "heldout_gev": 0.558941895474408,
+      "excluded_samples": 17982,
+      "holm_p": 0.3166833166833167
+    },
+    {
+      "run": 4,
+      "id": "ec8d48c588634cfb8cffefd072f02ed2",
+      "condition": "motor_imagery",
+      "cmi_bits": 0.009395878030643345,
+      "p_value": 0.000999000999000999,
+      "heldout_gev": 0.5652765641407365,
+      "excluded_samples": 9987,
+      "holm_p": 0.003996003996003996
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software and the scientific methods and dataset listed in docs/references.bib."
+title: "NEUROPHASE: Neural-State Grammar and Temporal Dynamics Research Laboratory"
+version: 2.1.0
+date-released: 2026-12-08
+type: software
+license: MIT
+authors:
+  - family-names: "NEUROPHASE contributors"
+abstract: "A local Python laboratory for reproducible EEG microstate syntax research. Experimental, not clinical software."

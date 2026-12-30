@@ -1,0 +1,8 @@
+# Reproducibility
+A fresh UUID directory contains config.json, metadata.json, results.json, arrays.npz, maps, analysis figure and report.md. SQLite stores statuses (running/complete/failed) and local source locations. Every real input is SHA-256 hashed, including BrainVision companions. Saved software versions, seed, timestamp, source identity, protocol and transformations support audit. Synthetic generator seed and version identify its input; arrays are also saved locally.
+
+`reproduce` regenerates from local input, refuses changed hashes and checks equality of scientific result structures. Identifiers and timestamps differ by design. Numerical equality was tested on the verified Python/dependency environment; cross-architecture floating-point identity is not guaranteed. Public configurations strip absolute paths. They must be re-pointed to downloaded files when moved; never publish your private SQLite registry.
+
+`cohort.analyze_cohort(files, heldout_subjects, output)` accepts an explicit list so the cohort cannot silently grow as a directory changes. The supplied reproduction script downloads only on an explicit flag and uses the recorded S001–S005 split. Reproducing reports requires the source dataset and its license; raw EEG is intentionally excluded from the archive.
+
+File inventory checksums exclude the manifest itself to avoid a circular hash. The archive checksum is external because a ZIP cannot contain its own final checksum. Release verification extracts into a distinct directory, checks inventory/checksums, creates a clean virtual environment and reruns commands. A final hash/inventory audit checks the delivered bytes.

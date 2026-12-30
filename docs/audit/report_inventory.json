@@ -1,0 +1,649 @@
+[
+  {
+    "path": "reports/cohort/cohort_results.json",
+    "sha256": "4c44af764530c0600d38b3f3e36d546f4affadfd6003914cef4ca5995694afc8",
+    "bytes": 489591,
+    "top_level_keys": [
+      "scope",
+      "training_subjects",
+      "heldout_subjects",
+      "participants",
+      "requested_recordings",
+      "exclusions",
+      "holm_family_size",
+      "recordings",
+      "seed",
+      "surrogates",
+      "k",
+      "channels",
+      "group_template_subject_weighting",
+      "rows",
+      "paired_eyes_open_minus_closed",
+      "heldout_discrete_models",
+      "heldout_continuous_models",
+      "mean_subject_transition_matrix",
+      "limitations"
+    ],
+    "summary": {
+      "scope": "exploratory small cohort; protocol Amendment A; not population confirmation",
+      "participants": 5,
+      "recordings": 14,
+      "paired_eyes_open_minus_closed": {
+        "n_participants": 3,
+        "mean_difference": -0.01881105029146113,
+        "cohen_dz": -0.37903518827320465,
+        "bootstrap_ci_95": [
+          -0.0660504892712348,
+          0.03290388933229149
+        ],
+        "p_value": 0.75,
+        "exact_sign_flip": true,
+        "permutations": 8,
+        "condition_a": "eyes_open",
+        "condition_b": "eyes_closed",
+        "included_subjects": [
+          "S001",
+          "S002",
+          "S005"
+        ],
+        "excluded_missing_pairs": [
+          "S003",
+          "S004"
+        ],
+        "recordings_per_subject_condition": "{('S001', 'eyes_closed'): 1, ('S001', 'eyes_open'): 1, ('S002', 'eyes_closed'): 1, ('S002', 'eyes_open'): 1, ('S004', 'eyes_closed'): 1, ('S005', 'eyes_closed'): 1, ('S005', 'eyes_open'): 1}"
+      },
+      "heldout_discrete_models": [
+        {
+          "order": 0,
+          "log_loss_bits": 1.9990057461331558,
+          "log_likelihood_bits": -6668.683169100208,
+          "accuracy": 0.27697841726618705,
+          "n_targets": 3336,
+          "observed_contexts": 1,
+          "full_parameter_count": 3
+        },
+        {
+          "order": 1,
+          "log_loss_bits": 1.5815341611680074,
+          "log_likelihood_bits": -5275.997961656472,
+          "accuracy": 0.3564148681055156,
+          "n_targets": 3336,
+          "observed_contexts": 4,
+          "full_parameter_count": 12
+        },
+        {
+          "order": 2,
+          "log_loss_bits": 1.5851668411480753,
+          "log_likelihood_bits": -5288.116582069979,
+          "accuracy": 0.34382494004796166,
+          "n_targets": 3336,
+          "observed_contexts": 12,
+          "full_parameter_count": 48
+        },
+        {
+          "order": 3,
+          "log_loss_bits": 1.5841271117982196,
+          "log_likelihood_bits": -5284.648044958861,
+          "accuracy": 0.3606115107913669,
+          "n_targets": 3336,
+          "observed_contexts": 36,
+          "full_parameter_count": 192
+        },
+        {
+          "order": 4,
+          "log_loss_bits": 1.591636425299913,
+          "log_likelihood_bits": -5309.699114800509,
+          "accuracy": 0.3591127098321343,
+          "n_targets": 3336,
+          "observed_contexts": 108,
+          "full_parameter_count": 768
+        }
+      ],
+      "heldout_continuous_models": [
+        {
+          "order": 1,
+          "mse_standardized": 4.746548352833891,
+          "persistence_mse": 3.6824630321816043,
+          "n_targets": 34,
+          "train_series": 52,
+          "test_series": 6,
+          "ridge_alpha": 1.0
+        },
+        {
+          "order": 3,
+          "mse_standardized": 10.909754874489506,
+          "persistence_mse": 3.6824630321816043,
+          "n_targets": 34,
+          "train_series": 52,
+          "test_series": 6,
+          "ridge_alpha": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "path": "reports/cohort/group_templates.npz",
+    "sha256": "22ed082419d7f73133ef633fc3099f6fe0f6f78ddca46e59ec663642c7e1cd2b",
+    "bytes": 2567
+  },
+  {
+    "path": "reports/cohort/participant_outcomes.csv",
+    "sha256": "11aa599f738217e81841d40aa3a034457602abaeccbee8031743c30c2871b94e",
+    "bytes": 1910
+  },
+  {
+    "path": "reports/cohort/reproduction.json",
+    "sha256": "4e0263b039d6498316cec7602531a1c2987d8397c2953f34397df2cf5cff8a1e",
+    "bytes": 66,
+    "top_level_keys": [
+      "numeric_results_equal",
+      "input_hashes_equal"
+    ],
+    "summary": {
+      "numeric_results_equal": true
+    }
+  },
+  {
+    "path": "reports/dataset_inventory.json",
+    "sha256": "2e4b7ee7ecaaa338a762bab4a53e9ae91af61f7ab8d68865d3d79910857898a0",
+    "bytes": 1498,
+    "top_level_keys": [
+      "dataset",
+      "version",
+      "subjects",
+      "subject_count",
+      "citation"
+    ],
+    "summary": {}
+  },
+  {
+    "path": "reports/extracted_pytest.txt",
+    "sha256": "bf85eab6bfa3b4152f4631b3bdfd5650d307076dfbb9b98630d520b003ec3230",
+    "bytes": 100
+  },
+  {
+    "path": "reports/formatting.txt",
+    "sha256": "f43412978e399f2781a01a83559b71c04990cf88196462c9a282d94a69f415cb",
+    "bytes": 27
+  },
+  {
+    "path": "reports/independent_verification.json",
+    "sha256": "4c01c108a24caaa1e9284b336dc51d4474f41cdcee240cf7c3ecaa2625d68cd1",
+    "bytes": 39213,
+    "top_level_keys": [
+      "archive_sha256",
+      "checks",
+      "passed",
+      "archive_contents"
+    ],
+    "summary": {
+      "passed": true
+    }
+  },
+  {
+    "path": "reports/lint.txt",
+    "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "bytes": 19
+  },
+  {
+    "path": "reports/packaging.txt",
+    "sha256": "dea59e987f4dcc13113c9a1ca58a55195dd422009c02660eb53408ce57418e61",
+    "bytes": 233
+  },
+  {
+    "path": "reports/pilot_S001R01/analysis.png",
+    "sha256": "1a88a56cc7c33d61a6f9b024e3392bc87f218affcca9ba4e9cedb08b35245353",
+    "bytes": 214366
+  },
+  {
+    "path": "reports/pilot_S001R01/config.json",
+    "sha256": "456a0031f36aa1407db1a8b98cc9880d1e73ef2cd438a3e857cda304080771c1",
+    "bytes": 681,
+    "top_level_keys": [
+      "source",
+      "subject",
+      "condition",
+      "seed",
+      "k",
+      "k_range",
+      "n_init",
+      "max_iter",
+      "peak_distance_ms",
+      "max_peaks",
+      "mode",
+      "smooth_ms",
+      "max_order",
+      "alpha",
+      "surrogates",
+      "train_fraction",
+      "gap_s",
+      "synthetic_seconds",
+      "preprocessing"
+    ],
+    "summary": {}
+  },
+  {
+    "path": "reports/pilot_S001R01/metadata.json",
+    "sha256": "72dfe38e7b682a2688985b232422fda43f29211d9def6c914be90e213f0b7cf9",
+    "bytes": 12163,
+    "top_level_keys": [
+      "timestamp",
+      "provenance",
+      "operations",
+      "software",
+      "python",
+      "neurophase",
+      "protocol"
+    ],
+    "summary": {}
+  },
+  {
+    "path": "reports/pilot_S001R01/microstates.png",
+    "sha256": "7636d026d9c95d351c3e6c924ac9f1c51d1194c410bf3896bc54c09dc62fcea5",
+    "bytes": 338020
+  },
+  {
+    "path": "reports/pilot_S001R01/report.md",
+    "sha256": "c235d063a2bbc6a1baac9d6b58b3b9813d989441c7935e5b65d0a303ae98d47d",
+    "bytes": 3357
+  },
+  {
+    "path": "reports/pilot_S001R01/results.json",
+    "sha256": "3340da006bd4d31cb18bd97befc12bae9e9a066ca595e101f853ed141b6708a1",
+    "bytes": 117370,
+    "top_level_keys": [
+      "experiment_id",
+      "timestamp",
+      "config",
+      "synthetic",
+      "provenance",
+      "subject",
+      "condition",
+      "sfreq",
+      "channels",
+      "samples",
+      "excluded_samples",
+      "operations",
+      "clustering",
+      "k_sensitivity",
+      "sequence",
+      "information",
+      "mode_sensitivity",
+      "models",
+      "surrogate",
+      "continuous",
+      "feature_autocorrelation",
+      "software",
+      "python",
+      "neurophase",
+      "protocol",
+      "validation_scope"
+    ],
+    "summary": {}
+  },
+  {
+    "path": "reports/pilot_S001R02/analysis.png",
+    "sha256": "913bc14356adb572ef935a5eccf6bf6cbd05a26c35ad94eebc17108997772faa",
+    "bytes": 221568
+  },
+  {
+    "path": "reports/pilot_S001R02/config.json",
+    "sha256": "5984f86754731a2d871cff3c1f22d9c0290f3f1c8d4a5194772c862bb06dfa50",
+    "bytes": 681,
+    "top_level_keys": [
+      "source",
+      "subject",
+      "condition",
+      "seed",
+      "k",
+      "k_range",
+      "n_init",
+      "max_iter",
+      "peak_distance_ms",
+      "max_peaks",
+      "mode",
+      "smooth_ms",
+      "max_order",
+      "alpha",
+      "surrogates",
+      "train_fraction",
+      "gap_s",
+      "synthetic_seconds",
+      "preprocessing"
+    ],
+    "summary": {}
+  },
+  {
+    "path": "reports/pilot_S001R02/metadata.json",
+    "sha256": "3237a0820063047dd00e67a68a6b9e5ce4cc2ebb8b6444d36943991de219b7e3",
+    "bytes": 12013,
+    "top_level_keys": [
+      "timestamp",
+      "provenance",
+      "operations",
+      "software",
+      "python",
+      "neurophase",
+      "protocol"
+    ],
+    "summary": {}
+  },
+  {
+    "path": "reports/pilot_S001R02/microstates.png",
+    "sha256": "d3730f4fee81ac3119101a8e090a806a7ed01a51a11161deb267ac6c370d9f31",
+    "bytes": 315062
+  },
+  {
+    "path": "reports/pilot_S001R02/report.md",
+    "sha256": "a6a7897dff2e729e7132998311d06b19aae314ac5d783b885e6497a99e811884",
+    "bytes": 3344
+  },
+  {
+    "path": "reports/pilot_S001R02/results.json",
+    "sha256": "20db7ea5f93be2226a3398cf29ca2ae9a9a50a5f2361cc5db4459ff3cbf58bef",
+    "bytes": 89659,
+    "top_level_keys": [
+      "experiment_id",
+      "timestamp",
+      "config",
+      "synthetic",
+      "provenance",
+      "subject",
+      "condition",
+      "sfreq",
+      "channels",
+      "samples",
+      "excluded_samples",
+      "operations",
+      "clustering",
+      "k_sensitivity",
+      "sequence",
+      "information",
+      "mode_sensitivity",
+      "models",
+      "surrogate",
+      "continuous",
+      "feature_autocorrelation",
+      "software",
+      "python",
+      "neurophase",
+      "protocol",
+      "validation_scope"
+    ],
+    "summary": {}
+  },
+  {
+    "path": "reports/pilot_S001R03/analysis.png",
+    "sha256": "db922382a6b290e32f5bc7b5ac2bbaf5094fcf8be4583ce54d169a03b4619676",
+    "bytes": 214068
+  },
+  {
+    "path": "reports/pilot_S001R03/config.json",
+    "sha256": "cd07bf1a4b05829d4050993d9a89794e157fd993d7a17ec6b885d043333ec6ae",
+    "bytes": 681,
+    "top_level_keys": [
+      "source",
+      "subject",
+      "condition",
+      "seed",
+      "k",
+      "k_range",
+      "n_init",
+      "max_iter",
+      "peak_distance_ms",
+      "max_peaks",
+      "mode",
+      "smooth_ms",
+      "max_order",
+      "alpha",
+      "surrogates",
+      "train_fraction",
+      "gap_s",
+      "synthetic_seconds",
+      "preprocessing"
+    ],
+    "summary": {}
+  },
+  {
+    "path": "reports/pilot_S001R03/metadata.json",
+    "sha256": "59de637bc33784d6d7a2747212253fa2d6ec04a65732e7f42a15c736f1399312",
+    "bytes": 15110,
+    "top_level_keys": [
+      "timestamp",
+      "provenance",
+      "operations",
+      "software",
+      "python",
+      "neurophase",
+      "protocol"
+    ],
+    "summary": {}
+  },
+  {
+    "path": "reports/pilot_S001R03/microstates.png",
+    "sha256": "364ae0c29a92d96a3fa285c6aed5edd0f891c1194dedc5c4cda32f16ca7639f8",
+    "bytes": 334264
+  },
+  {
+    "path": "reports/pilot_S001R03/report.md",
+    "sha256": "b915fc69c314d48073d00d8020e99525e348dadf8306382823814918124d6421",
+    "bytes": 3368
+  },
+  {
+    "path": "reports/pilot_S001R03/results.json",
+    "sha256": "e938b61ff105047f6843777909d3b131b9808c824981cd55d6afad9380924694",
+    "bytes": 87127,
+    "top_level_keys": [
+      "experiment_id",
+      "timestamp",
+      "config",
+      "synthetic",
+      "provenance",
+      "subject",
+      "condition",
+      "sfreq",
+      "channels",
+      "samples",
+      "excluded_samples",
+      "operations",
+      "clustering",
+      "k_sensitivity",
+      "sequence",
+      "information",
+      "mode_sensitivity",
+      "models",
+      "surrogate",
+      "continuous",
+      "feature_autocorrelation",
+      "software",
+      "python",
+      "neurophase",
+      "protocol",
+      "validation_scope"
+    ],
+    "summary": {}
+  },
+  {
+    "path": "reports/pilot_S001R04/analysis.png",
+    "sha256": "4c7e00c07244b928c5dbee943a77a5380164930f0b04cb623ad172916b9a67ed",
+    "bytes": 218574
+  },
+  {
+    "path": "reports/pilot_S001R04/config.json",
+    "sha256": "9f023f7b7609f92d58638ad7a9d9d6037dab14c799d1a8d5a238c049e376a20d",
+    "bytes": 681,
+    "top_level_keys": [
+      "source",
+      "subject",
+      "condition",
+      "seed",
+      "k",
+      "k_range",
+      "n_init",
+      "max_iter",
+      "peak_distance_ms",
+      "max_peaks",
+      "mode",
+      "smooth_ms",
+      "max_order",
+      "alpha",
+      "surrogates",
+      "train_fraction",
+      "gap_s",
+      "synthetic_seconds",
+      "preprocessing"
+    ],
+    "summary": {}
+  },
+  {
+    "path": "reports/pilot_S001R04/metadata.json",
+    "sha256": "d01343d6730fdbb769972adf450d1f43005aedc5f31761c1bf752d524d51b10c",
+    "bytes": 15632,
+    "top_level_keys": [
+      "timestamp",
+      "provenance",
+      "operations",
+      "software",
+      "python",
+      "neurophase",
+      "protocol"
+    ],
+    "summary": {}
+  },
+  {
+    "path": "reports/pilot_S001R04/microstates.png",
+    "sha256": "c1f435e5b001b09ebb0714dc54e944d63ace6812d71d0deb3235676182be0aba",
+    "bytes": 333417
+  },
+  {
+    "path": "reports/pilot_S001R04/report.md",
+    "sha256": "4803a5c1cee0ee2623f0783859fe0dd22b743f57a66ad4336cd2e46d8c96b5d8",
+    "bytes": 3349
+  },
+  {
+    "path": "reports/pilot_S001R04/results.json",
+    "sha256": "46f23c373a97181d95294eddacb7ba5c8500fb918e1f0400636f6557dab77a26",
+    "bytes": 161708,
+    "top_level_keys": [
+      "experiment_id",
+      "timestamp",
+      "config",
+      "synthetic",
+      "provenance",
+      "subject",
+      "condition",
+      "sfreq",
+      "channels",
+      "samples",
+      "excluded_samples",
+      "operations",
+      "clustering",
+      "k_sensitivity",
+      "sequence",
+      "information",
+      "mode_sensitivity",
+      "models",
+      "surrogate",
+      "continuous",
+      "feature_autocorrelation",
+      "software",
+      "python",
+      "neurophase",
+      "protocol",
+      "validation_scope"
+    ],
+    "summary": {}
+  },
+  {
+    "path": "reports/pytest.txt",
+    "sha256": "a21ab41b6a9d2fe51591d23786ad47afce99f297828c4f3153acda6985212486",
+    "bytes": 99
+  },
+  {
+    "path": "reports/real_data_pilot.json",
+    "sha256": "d984464c99f99921c752d23b5a8e5b3eed459738cca80ee70bf4fb4a1e637b66",
+    "bytes": 1361,
+    "top_level_keys": [
+      "status",
+      "participants",
+      "surrogates_per_recording",
+      "results"
+    ],
+    "summary": {
+      "participants": [
+        "S001"
+      ]
+    }
+  },
+  {
+    "path": "reports/real_data_reproduction.json",
+    "sha256": "138feb6e7ed572c8be4b811a6b7d00a43ae93fc3af3d68f46349155f861a12cb",
+    "bytes": 156,
+    "top_level_keys": [
+      "dataset",
+      "recording",
+      "numeric_results_equal",
+      "new_experiment_id"
+    ],
+    "summary": {
+      "numeric_results_equal": true
+    }
+  },
+  {
+    "path": "reports/research_findings.md",
+    "sha256": "c2213be038a69a0c34e0f68c6b22222098e50c8ee33de2e57e501ec797ab0514",
+    "bytes": 1918
+  },
+  {
+    "path": "reports/scientific_validation.json",
+    "sha256": "d4b0de5e6e5010fe0c9789577665065feb5924ff4356b01bc216f344d31dd4a0",
+    "bytes": 8010,
+    "top_level_keys": [
+      "seed",
+      "map_min_absolute_correlation",
+      "high_gfp_adjusted_rand",
+      "null_repetitions",
+      "surrogates_per_repetition",
+      "false_positives",
+      "false_positive_rate",
+      "false_positive_rate_ci_95",
+      "anti_conservatism_binomial_p",
+      "null_p_values",
+      "power_p_values",
+      "power",
+      "known_order_prediction",
+      "continuous_known_order",
+      "bootstrap_coverage_100",
+      "paired_null",
+      "passed",
+      "limits"
+    ],
+    "summary": {
+      "false_positive_rate": 0.05,
+      "power": 1.0,
+      "passed": true
+    }
+  },
+  {
+    "path": "reports/sensitivity.json",
+    "sha256": "61d29b582ed803b4468c1b1fdc037a8d655ce68d19efb2f0e6cd509409f585f3",
+    "bytes": 11094,
+    "top_level_keys": [
+      "scope",
+      "recording",
+      "input_sha256",
+      "surrogates",
+      "seed",
+      "operations",
+      "rows"
+    ],
+    "summary": {
+      "scope": "Exploratory; repeated views of one recording, not independent participants"
+    }
+  },
+  {
+    "path": "reports/type_check.txt",
+    "sha256": "fc409d91e6c781eb25a1ec1310b7fcb0086b74ed3aa2c415bcd73f884f23f07a",
+    "bytes": 44
+  }
+]

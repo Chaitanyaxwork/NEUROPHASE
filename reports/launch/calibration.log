@@ -1,0 +1,6 @@
+binary_stationary 43 1000
+four_state_stationary 49 1000
+short_sparse 7 100
+nonstationary_stress 100 100
+order2_power 100 100
+order3_stress_cmi2 51 100

@@ -1,0 +1,479 @@
+{
+  "scope": "Exploratory two-participant imagery-run pilot; state templates separately trained per experiment; compare CMI not state identity; no population claim",
+  "runs": [
+    {
+      "subject": "S001",
+      "event": "whole",
+      "status": "complete",
+      "p_value": 0.000999000999000999,
+      "accepted_trials": 0,
+      "exclusions": [],
+      "holm_planned_family_8": 0.007992007992007992
+    },
+    {
+      "subject": "S001",
+      "event": "T0",
+      "status": "complete",
+      "p_value": 0.014985014985014986,
+      "accepted_trials": 3,
+      "exclusions": [
+        {
+          "trial": 0,
+          "event": "T0",
+          "onset_s": 0.0,
+          "duration_s": 4.2,
+          "start": 0,
+          "stop": 672,
+          "baseline_start": 0,
+          "baseline_stop": 0,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 2,
+          "event": "T0",
+          "onset_s": 8.3,
+          "duration_s": 4.2,
+          "start": 1328,
+          "stop": 2000,
+          "baseline_start": 1328,
+          "baseline_stop": 1328,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 4,
+          "event": "T0",
+          "onset_s": 16.6,
+          "duration_s": 4.2,
+          "start": 2656,
+          "stop": 3328,
+          "baseline_start": 2656,
+          "baseline_stop": 2656,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 6,
+          "event": "T0",
+          "onset_s": 24.9,
+          "duration_s": 4.2,
+          "start": 3984,
+          "stop": 4656,
+          "baseline_start": 3984,
+          "baseline_stop": 3984,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 8,
+          "event": "T0",
+          "onset_s": 33.2,
+          "duration_s": 4.2,
+          "start": 5312,
+          "stop": 5984,
+          "baseline_start": 5312,
+          "baseline_stop": 5312,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 12,
+          "event": "T0",
+          "onset_s": 49.8,
+          "duration_s": 4.2,
+          "start": 7968,
+          "stop": 8640,
+          "baseline_start": 7968,
+          "baseline_stop": 7968,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 14,
+          "event": "T0",
+          "onset_s": 58.1,
+          "duration_s": 4.2,
+          "start": 9296,
+          "stop": 9968,
+          "baseline_start": 9296,
+          "baseline_stop": 9296,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 16,
+          "event": "T0",
+          "onset_s": 66.4,
+          "duration_s": 4.2,
+          "start": 10624,
+          "stop": 11296,
+          "baseline_start": 10624,
+          "baseline_stop": 10624,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 18,
+          "event": "T0",
+          "onset_s": 74.7,
+          "duration_s": 0.3,
+          "start": 11952,
+          "stop": 12000,
+          "baseline_start": 11952,
+          "baseline_stop": 11952,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 21,
+          "event": "T0",
+          "onset_s": 75.0,
+          "duration_s": 3.9,
+          "start": 12000,
+          "stop": 12624,
+          "baseline_start": 12000,
+          "baseline_stop": 12000,
+          "partition": "test",
+          "exclusion": "split_or_gap_boundary"
+        },
+        {
+          "trial": 23,
+          "event": "T0",
+          "onset_s": 83.0,
+          "duration_s": 4.2,
+          "start": 13280,
+          "stop": 13952,
+          "baseline_start": 13280,
+          "baseline_stop": 13280,
+          "partition": "test",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 27,
+          "event": "T0",
+          "onset_s": 99.6,
+          "duration_s": 4.2,
+          "start": 15936,
+          "stop": 16608,
+          "baseline_start": 15936,
+          "baseline_stop": 15936,
+          "partition": "test",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 29,
+          "event": "T0",
+          "onset_s": 107.9,
+          "duration_s": 4.2,
+          "start": 17264,
+          "stop": 17936,
+          "baseline_start": 17264,
+          "baseline_stop": 17264,
+          "partition": "test",
+          "exclusion": "artifact_or_short_clean_interval"
+        }
+      ],
+      "holm_planned_family_8": 0.08991008991008992
+    },
+    {
+      "subject": "S001",
+      "event": "T1",
+      "status": "failed",
+      "error": "Insufficient clean training/held-out GFP peaks"
+    },
+    {
+      "subject": "S001",
+      "event": "T2",
+      "status": "failed",
+      "error": "Insufficient clean training/held-out GFP peaks"
+    },
+    {
+      "subject": "S002",
+      "event": "whole",
+      "status": "complete",
+      "p_value": 0.08491508491508491,
+      "accepted_trials": 0,
+      "exclusions": [],
+      "holm_planned_family_8": 0.4245754245754246
+    },
+    {
+      "subject": "S002",
+      "event": "T0",
+      "status": "complete",
+      "p_value": 0.18081918081918083,
+      "accepted_trials": 4,
+      "exclusions": [
+        {
+          "trial": 0,
+          "event": "T0",
+          "onset_s": 0.0,
+          "duration_s": 4.1,
+          "start": 0,
+          "stop": 656,
+          "baseline_start": 0,
+          "baseline_stop": 0,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 4,
+          "event": "T0",
+          "onset_s": 16.4,
+          "duration_s": 4.1,
+          "start": 2624,
+          "stop": 3280,
+          "baseline_start": 2624,
+          "baseline_stop": 2624,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 8,
+          "event": "T0",
+          "onset_s": 32.8,
+          "duration_s": 4.1,
+          "start": 5248,
+          "stop": 5904,
+          "baseline_start": 5248,
+          "baseline_stop": 5248,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 10,
+          "event": "T0",
+          "onset_s": 41.0,
+          "duration_s": 4.1,
+          "start": 6560,
+          "stop": 7216,
+          "baseline_start": 6560,
+          "baseline_stop": 6560,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 12,
+          "event": "T0",
+          "onset_s": 49.2,
+          "duration_s": 4.1,
+          "start": 7872,
+          "stop": 8528,
+          "baseline_start": 7872,
+          "baseline_stop": 7872,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 14,
+          "event": "T0",
+          "onset_s": 57.4,
+          "duration_s": 4.1,
+          "start": 9184,
+          "stop": 9840,
+          "baseline_start": 9184,
+          "baseline_stop": 9184,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 16,
+          "event": "T0",
+          "onset_s": 65.6,
+          "duration_s": 4.1,
+          "start": 10496,
+          "stop": 11152,
+          "baseline_start": 10496,
+          "baseline_stop": 10496,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 18,
+          "event": "T0",
+          "onset_s": 73.8,
+          "duration_s": 0.0,
+          "start": 11808,
+          "stop": 11808,
+          "baseline_start": 11808,
+          "baseline_stop": 11808,
+          "partition": "train",
+          "exclusion": "empty_interval"
+        },
+        {
+          "trial": 22,
+          "event": "T0",
+          "onset_s": 73.8,
+          "duration_s": 4.1,
+          "start": 11808,
+          "stop": 12464,
+          "baseline_start": 11808,
+          "baseline_stop": 11808,
+          "partition": "test",
+          "exclusion": "split_or_gap_boundary"
+        },
+        {
+          "trial": 24,
+          "event": "T0",
+          "onset_s": 82.0,
+          "duration_s": 4.1,
+          "start": 13120,
+          "stop": 13776,
+          "baseline_start": 13120,
+          "baseline_stop": 13120,
+          "partition": "test",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 28,
+          "event": "T0",
+          "onset_s": 98.4,
+          "duration_s": 4.1,
+          "start": 15744,
+          "stop": 16400,
+          "baseline_start": 15744,
+          "baseline_stop": 15744,
+          "partition": "test",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 32,
+          "event": "T0",
+          "onset_s": 114.8,
+          "duration_s": 4.1,
+          "start": 18368,
+          "stop": 19024,
+          "baseline_start": 18368,
+          "baseline_stop": 18368,
+          "partition": "test",
+          "exclusion": "artifact_or_short_clean_interval"
+        }
+      ],
+      "holm_planned_family_8": 0.7232767232767233
+    },
+    {
+      "subject": "S002",
+      "event": "T1",
+      "status": "complete",
+      "p_value": 0.3646353646353646,
+      "accepted_trials": 3,
+      "exclusions": [
+        {
+          "trial": 1,
+          "event": "T1",
+          "onset_s": 4.1,
+          "duration_s": 4.1,
+          "start": 656,
+          "stop": 1312,
+          "baseline_start": 656,
+          "baseline_stop": 656,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 5,
+          "event": "T1",
+          "onset_s": 20.5,
+          "duration_s": 4.1,
+          "start": 3280,
+          "stop": 3936,
+          "baseline_start": 3280,
+          "baseline_stop": 3280,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 23,
+          "event": "T1",
+          "onset_s": 77.9,
+          "duration_s": 4.1,
+          "start": 12464,
+          "stop": 13120,
+          "baseline_start": 12464,
+          "baseline_stop": 12464,
+          "partition": "test",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 31,
+          "event": "T1",
+          "onset_s": 110.7,
+          "duration_s": 4.1,
+          "start": 17712,
+          "stop": 18368,
+          "baseline_start": 17712,
+          "baseline_stop": 17712,
+          "partition": "test",
+          "exclusion": "artifact_or_short_clean_interval"
+        }
+      ],
+      "holm_planned_family_8": 1.0
+    },
+    {
+      "subject": "S002",
+      "event": "T2",
+      "status": "complete",
+      "p_value": 0.001998001998001998,
+      "accepted_trials": 5,
+      "exclusions": [
+        {
+          "trial": 7,
+          "event": "T2",
+          "onset_s": 28.7,
+          "duration_s": 4.1,
+          "start": 4592,
+          "stop": 5248,
+          "baseline_start": 4592,
+          "baseline_stop": 4592,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 11,
+          "event": "T2",
+          "onset_s": 45.1,
+          "duration_s": 4.1,
+          "start": 7216,
+          "stop": 7872,
+          "baseline_start": 7216,
+          "baseline_stop": 7216,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 17,
+          "event": "T2",
+          "onset_s": 69.7,
+          "duration_s": 4.1,
+          "start": 11152,
+          "stop": 11808,
+          "baseline_start": 11152,
+          "baseline_stop": 11152,
+          "partition": "train",
+          "exclusion": "artifact_or_short_clean_interval"
+        },
+        {
+          "trial": 19,
+          "event": "T2",
+          "onset_s": 73.8,
+          "duration_s": 0.0,
+          "start": 11808,
+          "stop": 11808,
+          "baseline_start": 11808,
+          "baseline_stop": 11808,
+          "partition": "train",
+          "exclusion": "empty_interval"
+        }
+      ],
+      "holm_planned_family_8": 0.013986013986013986
+    }
+  ],
+  "paired_comparisons": {
+    "T1-T0": {
+      "unavailable": "Need at least two complete finite participant pairs"
+    },
+    "T2-T0": {
+      "unavailable": "Need at least two complete finite participant pairs"
+    }
+  }
+}

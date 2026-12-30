@@ -1,0 +1,4 @@
+# Product audit
+The existing workstation has working numerical controls and useful empty states. It is not yet a coherent first-run product: file paths are unexplained, saved settings can diverge from previews, results on several pages disappear after reruns, no event wizard exists, and export is Markdown/JSON only. The settings documentation path disappears in a wheel install. Add guided entry, explicit workspace/storage visibility, event selection, persisted result summaries, job progress/recovery and publication-oriented exports. Preserve all existing analytical pages. AppTest and real browser screenshots must demonstrate the upgraded experience; no rendered marketing mockups substitute for a running application.
+
+P1: completing the full save/reopen/reproduce/PDF/export/relaunch path. P2: multi-user deployments and a standalone signed installer are outside this local single-researcher edition; a reliable wheel takes priority.

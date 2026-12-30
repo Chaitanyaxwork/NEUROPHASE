@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-12-09T13:50:59.046393+00:00",
+  "reports": [
+    {
+      "path": "reports/launch/event_examples/S001_T0/report.pdf",
+      "sha256": "0f91d85e752ef1c13b3b24ac195114689e5faa00d733048742c39f346cbe19a4",
+      "pages": 3,
+      "review": "All pages rendered with PDFium and visually inspected; no clipping, overlap or blank pages observed"
+    },
+    {
+      "path": "reports/launch/event_examples/S001_whole/report.pdf",
+      "sha256": "76f9c7439c017ef22c70bbd5af1c76da63d4cc83dba401f4b755f0c574f00d10",
+      "pages": 3,
+      "review": "All pages rendered with PDFium and visually inspected; no clipping, overlap or blank pages observed"
+    },
+    {
+      "path": "reports/launch/event_examples/S002_T0/report.pdf",
+      "sha256": "49194e3ce53c2a2201f22ca8cbd730c58e7eeaa265721453e82c0417b3a02a1a",
+      "pages": 3,
+      "review": "All pages rendered with PDFium and visually inspected; no clipping, overlap or blank pages observed"
+    },
+    {
+      "path": "reports/launch/event_examples/S002_T1/report.pdf",
+      "sha256": "cf5008ec3e4fa6d5b4ecd56d09fb49e397e9dbf08060715831ba32f08f65ec71",
+      "pages": 3,
+      "review": "All pages rendered with PDFium and visually inspected; no clipping, overlap or blank pages observed"
+    },
+    {
+      "path": "reports/launch/event_examples/S002_T2/report.pdf",
+      "sha256": "100288cf4c3fd33f43c6dbd722b1ff0688699fd7ec3b781880155302b186b3ab",
+      "pages": 3,
+      "review": "All pages rendered with PDFium and visually inspected; no clipping, overlap or blank pages observed"
+    },
+    {
+      "path": "reports/launch/event_examples/S002_whole/report.pdf",
+      "sha256": "80660004162b09d740ff035105b8e69c0af3e2c7c3e1decea2798ef124348c4b",
+      "pages": 3,
+      "review": "All pages rendered with PDFium and visually inspected; no clipping, overlap or blank pages observed"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+trial,event,onset_s,duration_s,start,stop,baseline_start,baseline_stop,partition,exclusion
+1,T1,4.1,4.1,656,1312,656,656,train,artifact_or_short_clean_interval
+5,T1,20.5,4.1,3280,3936,3280,3280,train,artifact_or_short_clean_interval
+9,T1,36.9,4.1,5904,6560,5904,5904,train,
+15,T1,61.5,4.1,9840,10496,9840,9840,train,
+23,T1,77.9,4.1,12464,13120,12464,12464,test,artifact_or_short_clean_interval
+27,T1,94.3,4.1,15088,15744,15088,15088,test,
+31,T1,110.7,4.1,17712,18368,17712,17712,test,artifact_or_short_clean_interval

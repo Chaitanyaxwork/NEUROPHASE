@@ -1,0 +1,34 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "processor": "arm64",
+  "scope": "Synthetic FIF loading/QC and isolated preprocessing; not full clustering/surrogate throughput; peak RSS includes fixture generation",
+  "results": [
+    {
+      "channels": 16,
+      "seconds": 60,
+      "load_qc_seconds": 0.013761666999926092,
+      "preprocessing_seconds": 0.09821904199998244,
+      "total_including_fixture_seconds": 0.17019575000040277,
+      "peak_rss_mib": 115.828125,
+      "clean_samples": 9600
+    },
+    {
+      "channels": 64,
+      "seconds": 600,
+      "load_qc_seconds": 0.08544179099999383,
+      "preprocessing_seconds": 0.27191370799982906,
+      "total_including_fixture_seconds": 0.4758335840001564,
+      "peak_rss_mib": 319.171875,
+      "clean_samples": 96000
+    },
+    {
+      "channels": 64,
+      "seconds": 1800,
+      "load_qc_seconds": 0.3119371249999858,
+      "preprocessing_seconds": 0.8592253339998024,
+      "total_including_fixture_seconds": 1.4892015410000567,
+      "peak_rss_mib": 734.359375,
+      "clean_samples": 288000
+    }
+  ]
+}
